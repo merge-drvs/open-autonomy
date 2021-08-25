@@ -24,6 +24,9 @@ from packages.valory.skills.abstract_round_abci.handlers import (
     HttpHandler as BaseHttpHandler,
 )
 from packages.valory.skills.abstract_round_abci.handlers import (
+    LedgerApiHandler as BaseLedgerApiHandler,
+)
+from packages.valory.skills.abstract_round_abci.handlers import (
     SigningHandler as BaseSigningHandler,
 )
 
@@ -31,3 +34,4 @@ from packages.valory.skills.abstract_round_abci.handlers import (
 ABCIPriceEstimationHandler = ABCIRoundHandler
 HttpHandler = BaseHttpHandler
 SigningHandler = BaseSigningHandler
+LedgerApiHandler = BaseLedgerApiHandler
