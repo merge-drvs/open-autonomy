@@ -63,7 +63,12 @@ class BaseApiSpecTest:
     ) -> None:
         """Run tests."""
         specs = self.api.get_spec(self.currency_id, self.convert_id)
-        assert all([key in specs for key in ["url", "api_id", "headers", "parameters"]])
+        assert all(
+            [
+                key in specs
+                for key in ["method", "url", "api_id", "headers", "parameters"]
+            ]
+        )
         http_response = get(
             url=specs["url"], params=specs["parameters"], headers=specs["headers"]
         )
