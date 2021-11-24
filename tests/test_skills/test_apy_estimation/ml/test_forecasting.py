@@ -24,3 +24,8 @@ class TestForecasting:
     def test_init_forecaster():
         # TODO
         assert False
+
+    @staticmethod
+    def test_train_forecaster():
+        # TODO
+        assert False
