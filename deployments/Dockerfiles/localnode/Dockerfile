@@ -28,6 +28,8 @@ RUN pip3 install -r requirements.txt
 VOLUME /tendermint
 EXPOSE 26656 26657
 ENV FLASK_APP=/app/app.py
+ENV FLASK_ENV=production
+
 STOPSIGNAL SIGTERM
 WORKDIR /tendermint
 
@@ -39,4 +41,4 @@ RUN chmod 777 -R /tendermint
 
 
 ENTRYPOINT ["/usr/bin/flask"]
-CMD ["run", "--no-reload", "--host=0.0.0.0", "--port=8080"]
+CMD ["run", "--no-reload", "--host=0.0.0.0", "--port=8080", ]
