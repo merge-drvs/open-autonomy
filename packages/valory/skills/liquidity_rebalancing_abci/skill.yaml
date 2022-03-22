@@ -7,17 +7,15 @@ description: This skill implements liquidity rebalancing capacities to move into
 license: Apache-2.0
 aea_version: '>=1.0.0, <2.0.0'
 fingerprint:
-  README.md: QmR5sLQeLggNn5gZ1kDWrqpkz5NzMdUZuWNkaQDpaMC85C
+  README.md: Qmdnhn6pApDV6UYJGgJGsLQbVQZjcimbPTNdsTXyNHJKFi
   __init__.py: QmNuC15NDuuzyfhdpYLpoVajvPGXN3EKR9GdBHDdM1mzgM
-  behaviours.py: QmfHM1W747dm1q2jbfnuJFET1U65Bkf9ErqHpJneVXY9kb
-  composition.py: QmNk7bKEWbPkZFh1nfoDyBWtV1Hq6rp7548czJV9n7A6ac
+  behaviours.py: QmUUXzvYwRrCLMSqxid7WqDibGJwW5HovVe4WCJBKzgqvS
   dialogues.py: QmfDThV4WCRzK88XDpW2hKDYCuEH4RxoHCoAkWpkBRGRPv
   fsm_specification.yaml: QmX3XcnEMJ8JLTkftDnFoanehLEJbqLgYM6cR9Y4DfPSYT
-  fsm_specification_composition.yaml: QmREc478nHKjcLrsZinCgBQT2tsABYfg4GStw1N6htjCTX
-  handlers.py: QmUCRqWDNcqCPL7vkt5bYAoPSQsJd2uBhy7jDhqdL1U8H5
-  models.py: QmYzwhy2pHbgMYbKtzVgGDTWsGsjxxaZnz4c3F6vdnkEeJ
-  payloads.py: QmdzQvNSWTS9rFqjDNA7ddNsW2H4xZYzLa5tbeqG4fuKNn
-  rounds.py: QmeNrzCXuNxsgevibHbRyVLDz3FqkZnxFucPYUtnwbMYnk
+  handlers.py: QmRbhnYTWnUPsWHYg9CbLhWQTFfw9faRZwjbTD6BGv7YtD
+  models.py: QmRALTaiv4Ny6PVjYbQQcBKaHjKSbpVABaxociC2Bkhgrh
+  payloads.py: QmciRtUWZHMaGV2givznHWNQ4Ky44MciprcwadLYjxcu4s
+  rounds.py: QmZPXPaUQpmFKvMrgY6YX45SH13T9kbbmpdRGtN5wtpuXi
 fingerprint_ignore_patterns: []
 connections:
 - valory/abci:0.1.0
@@ -36,9 +34,6 @@ protocols:
 - valory/ledger_api:1.0.0
 skills:
 - valory/abstract_round_abci:0.1.0
-- valory/price_estimation_abci:0.1.0
-- valory/reset_pause_abci:0.1.0
-- valory/transaction_settlement_abci:0.1.0
 behaviours:
   main:
     args: {}
@@ -46,7 +41,7 @@ behaviours:
 handlers:
   abci:
     args: {}
-    class_name: ABCILiquiditRebalancing
+    class_name: ABCILiquidityRebalancing
   contract_api:
     args: {}
     class_name: ContractApiHandler
@@ -121,4 +116,4 @@ models:
     args: {}
     class_name: SharedState
 dependencies: {}
-is_abstract: false
+is_abstract: true
