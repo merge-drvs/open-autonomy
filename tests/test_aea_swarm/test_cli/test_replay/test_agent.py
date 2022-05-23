@@ -22,11 +22,20 @@
 
 import os
 from pathlib import Path
-from typing import Tuple
+from typing import Any, Tuple
 from unittest import mock
-from tests.test_aea_swarm.test_cli.base import BaseCliTest
-from tests.conftest import ROOT_DIR
+
 from aea_swarm.cli import cli
+from aea_swarm.replay.agent import AgentRunner
+
+from tests.conftest import ROOT_DIR
+from tests.test_aea_swarm.test_cli.base import BaseCliTest
+
+
+def ctrl_c(*args: Any) -> None:
+    """Send control C."""
+
+    raise KeyboardInterrupt()
 
 
 class TestAgentRunner(BaseCliTest):
@@ -44,9 +53,7 @@ class TestAgentRunner(BaseCliTest):
 
         os.chdir(ROOT_DIR)
 
-    def test_run(
-        self,
-    ) -> None:
+    def test_run(self) -> None:
         """Test run."""
 
         self.cli_runner.invoke(
@@ -63,6 +70,10 @@ class TestAgentRunner(BaseCliTest):
             ),
         )
 
-        with mock.patch("aea_swarm.replay.agent.AgentRunner") as mock_obj:
-            self.run_cli(("0",))
-            mock_obj.assert_any_call()
+        with mock.patch.object(AgentRunner, "start", new=ctrl_c), mock.patch.object(
+            AgentRunner, "stop"
+        ) as stop_mock:
+            result = self.run_cli(("0",))
+
+            assert result.exit_code == 0
+            stop_mock.assert_any_call()
