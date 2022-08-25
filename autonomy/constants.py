@@ -31,3 +31,4 @@ HARDHAT_IMAGE_VERSION = os.environ.get("HARDHAT_IMAGE_VERSION", DEFAULT_IMAGE_VE
 OPEN_AEA_IMAGE_NAME = "valory/open-autonomy-open-aea"
 TENDERMINT_IMAGE_NAME = "valory/open-autonomy-tendermint"
 HARDHAT_IMAGE_NAME = "valory/open-autonomy-hardhat"
+ABSTRACT_ROUND_ABCI_SKILL_WITH_HASH = "valory/abstract_round_abci:0.1.0:bafybeibmwz5b7khd2efbegr7djknjdtwfrm6ufmsyiyhoxwz6r6p5cljv4"
