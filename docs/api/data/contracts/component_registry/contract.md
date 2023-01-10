@@ -14,16 +14,6 @@ class ComponentRegistryContract(Contract)
 
 The Service Registry contract.
 
-<a id="autonomy.data.contracts.component_registry.contract.ComponentRegistryContract.UnitType"></a>
-
-## UnitType Objects
-
-```python
-class UnitType(Enum)
-```
-
-Unit type.
-
 <a id="autonomy.data.contracts.component_registry.contract.ComponentRegistryContract.get_raw_transaction"></a>
 
 #### get`_`raw`_`transaction
