@@ -21,8 +21,8 @@ protocols:
 - valory/http:1.0.0:bafybeigzqo2zaakcjtzzsm6dh4x73v72xg6ctk6muyp5uq5ueb7y34fbxy
 skills:
 - valory/abstract_abci:0.1.0:bafybeieeqbasxxghxaj7xffnto7ybegom2kl4y544cskysowmjcjd3szhe
-- valory/abstract_round_abci:0.1.0:bafybeicgnwjdwbhnhgbkwmmdcthmasoqihxr6uy4gz63dr3a6nsa4lbhx4
-- valory/hello_world_abci:0.1.0:bafybeidxgs3urcfsnk2hbo4hbphl722kbwdrsoiuy6yfsi7adpsn4x6nzy
+- valory/abstract_round_abci:0.1.0:bafybeiavrl23j5qtd5cwjnijujxpq6jvrbgoauia6nesbrktwhkn353ggm
+- valory/hello_world_abci:0.1.0:bafybeidxyq7xxjh3ey2rpa53sxaew6d3suncihb7gp4ugc34exb323wgrq
 default_ledger: ethereum
 required_ledgers:
 - ethereum
